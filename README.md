@@ -1,17 +1,17 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
-  <img src="assets/header-light.svg" width="400" alt="Abhishek Verma, co-founder, OddMinds">
+  <img src="assets/header-light.svg" width="440" alt="Hey, I'm Abhishek. Co-founder, OddMinds">
 </picture>
 
-Performance and low-level systems. Rust, C++, Metal, PostgreSQL.
+I'm a co-founder of [OddMinds](https://oddminds.us), where we build AI products. I work on performance and low-level systems, mostly in Rust, with some C++, Metal and PostgreSQL.
 
-<table>
-  <tr><td><a href="https://trycrux.co">Crux</a></td><td>AI search visibility</td><td>530,888 answers analysed, 7,600 a day</td></tr>
-  <tr><td><a href="https://clario.emiactech.com">Clario</a></td><td>Meeting minutes, transcribed on device</td><td>769 meetings, 258 hours</td></tr>
-  <tr><td><a href="https://timo.emiactech.com">Timo</a></td><td>Time tracking</td><td>80,047 hours</td></tr>
-  <tr><td><a href="https://airnote.emiactech.com">AirNote</a></td><td>Dictation</td><td><a href="https://github.com/EMIAC-org/Said">Source</a></td></tr>
-</table>
+What we're building:
 
-<sub>January 2027</sub>
+- [**Crux**](https://trycrux.co): AI search visibility. 530,888 answers analysed, about 7,600 more a day.
+- [**Clario**](https://clario.emiactech.com): meeting minutes, transcribed on device. 769 meetings, 258 hours.
+- [**Timo**](https://timo.emiactech.com): time tracking. 80,047 hours tracked.
+- [**AirNote**](https://airnote.emiactech.com): dictation, in English and Hindi. [Open source](https://github.com/EMIAC-org/Said).
 
-[oddminds.us](https://oddminds.us) · [LinkedIn](https://www.linkedin.com/in/abhishek-verma-6803b1309/)
+You can find me on [LinkedIn](https://www.linkedin.com/in/abhishek-verma-6803b1309/).
+
+<sub>Numbers from January 2027.</sub>
