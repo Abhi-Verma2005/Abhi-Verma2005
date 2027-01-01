@@ -1,9 +1,9 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
-  <img src="assets/header-light.svg" width="440" alt="Hey, I'm Abhishek. Co-founder, OddMinds">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/hey-dark.svg">
+  <img src="assets/hey-light.svg" width="440" alt="Hey, I'm Abhishek. Co-founder, OddMinds">
 </picture>
 
-I'm a co-founder of [OddMinds](https://oddminds.us), where we build AI products. I work on performance and low-level systems, mostly in Rust, with some C++, Metal and PostgreSQL.
+At [OddMinds](https://oddminds.us) we build AI products. I work on performance and low-level systems, mostly in Rust, with some C++, Metal and PostgreSQL.
 
 What we're building:
 
